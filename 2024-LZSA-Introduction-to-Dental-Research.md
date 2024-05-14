@@ -16,10 +16,11 @@ Search
 *   AI Search [Consensus](https://www.google.com/url?q=https://consensus.app/&sa=D&source=editors&ust=1715695049771997&usg=AOvVaw387moqaHnc5Nq2i904VQ06) ($)
 *   [Many short videos with tips and AI tools for research](https://www.google.com/url?q=https://www.youtube.com/results?search_query%3Dsearch%2Bai%2Bresearch%2Bstapleton&sa=D&source=editors&ust=1715695049772208&usg=AOvVaw1uKPzZo3HWZKuh1buGDNDw)
 
-Review Dental Research
+Read Dental Research
 ----------------------
 
-*   Basic: [Understanding Health Research](https://www.google.com/url?q=https://www.understandinghealthresearch.org/&sa=D&source=editors&ust=1715695049772498&usg=AOvVaw3amSvq-3b1qCMY0wUghPN5)
+* Essential: [Data organization in spreadsheets](https://peerj.com/preprints/3183v1/)<span style="text-decoration:underline;"> & [How to Share Data for Collaboration](https://www.tandfonline.com/doi/full/10.1080/00031305.2017.1375987)</span>  
+* Basic: [Understanding Health Research](https://www.google.com/url?q=https://www.understandinghealthresearch.org/&sa=D&source=editors&ust=1715695049772498&usg=AOvVaw3amSvq-3b1qCMY0wUghPN5)
 *   How to read any research paper: [Reporting Guidelines](https://www.google.com/url?q=https://www.equator-network.org/&sa=D&source=editors&ust=1715695049772739&usg=AOvVaw3NkHtO58Zs40NL8_EIsG_u)
 *   Advanced: [Johns Hopkins - Introduction to Systematic Review and Meta-Analysis](https://www.google.com/url?q=https://www.coursera.org/learn/systematic-review&sa=D&source=editors&ust=1715695049773063&usg=AOvVaw0PIGkkyaZXK2ItxfvcwGjI)
 
