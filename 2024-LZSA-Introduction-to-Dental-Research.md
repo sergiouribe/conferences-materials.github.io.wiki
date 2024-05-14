@@ -1,0 +1,64 @@
+LZSA Research Conference
+========================
+
+[Sergio Uribe, Assoc Prof. RSU](https://www.google.com/url?q=https://science.rsu.lv/en/persons/sergio-e-uribe&sa=D&source=editors&ust=1715695049769850&usg=AOvVaw3KTO3lUtwwIL-oQ3taNEVM) - [@sergiouribe](https://www.google.com/url?q=https://twitter.com/sergiouribe&sa=D&source=editors&ust=1715695049770228&usg=AOvVaw3u1p1JxE-xaQ8CGzULWBqm) - [sergio.uribe@rsu.lv](mailto:sergio.uribe@rsu.lv) 
+
+The research question
+---------------------
+
+*   Start from the beginning: [The Research Question](https://www.google.com/url?q=https://docs.google.com/document/d/e/2PACX-1vTEKKYh0dpLnB6geiUz78RGXRpN2v35X2uLz72NZafWZ-R3U8etqXpHyiuaagAIJQtjblqDFdbcYbso/pub&sa=D&source=editors&ust=1715695049770824&usg=AOvVaw1_V7gTLcRBgFjgsCQxSSUo)
+
+Search
+------
+
+*   [PubMed](https://www.google.com/url?q=https://pubmed.ncbi.nlm.nih.gov/&sa=D&source=editors&ust=1715695049771138&usg=AOvVaw0_0pyrk5ZMQ2Sp0GtW1aG3) (master this and you are done:  [What is in PubMed?](https://www.google.com/url?q=https://www.youtube.com/watch?v%3DCTLHITWD2hA%26list%3DPL7dF9e2qSW0YkmxDTsUG6p4hJjYOPT0Uj&sa=D&source=editors&ust=1715695049771366&usg=AOvVaw0jr3d9eZRwqSAiZrlbsbdN))
+*   AI Search [Elicit](https://www.google.com/url?q=https://elicit.com/&sa=D&source=editors&ust=1715695049771723&usg=AOvVaw05ud_CB2INLq4LuMtTbwdm) ($)
+*   AI Search [Consensus](https://www.google.com/url?q=https://consensus.app/&sa=D&source=editors&ust=1715695049771997&usg=AOvVaw387moqaHnc5Nq2i904VQ06) ($)
+*   [Many short videos with tips and AI tools for research](https://www.google.com/url?q=https://www.youtube.com/results?search_query%3Dsearch%2Bai%2Bresearch%2Bstapleton&sa=D&source=editors&ust=1715695049772208&usg=AOvVaw1uKPzZo3HWZKuh1buGDNDw)
+
+Review Dental Research
+----------------------
+
+*   Basic: [Understanding Health Research](https://www.google.com/url?q=https://www.understandinghealthresearch.org/&sa=D&source=editors&ust=1715695049772498&usg=AOvVaw3amSvq-3b1qCMY0wUghPN5)
+*   How to read any research paper: [Reporting Guidelines](https://www.google.com/url?q=https://www.equator-network.org/&sa=D&source=editors&ust=1715695049772739&usg=AOvVaw3NkHtO58Zs40NL8_EIsG_u)
+*   Advanced: [Johns Hopkins - Introduction to Systematic Review and Meta-Analysis](https://www.google.com/url?q=https://www.coursera.org/learn/systematic-review&sa=D&source=editors&ust=1715695049773063&usg=AOvVaw0PIGkkyaZXK2ItxfvcwGjI)
+
+Data Analysis
+-------------
+
+*   [Beginner - Learn | RStudio Education](https://www.google.com/url?q=https://education.rstudio.com/learn/beginner/&sa=D&source=editors&ust=1715695049773372&usg=AOvVaw11yKlSrPkr3W-NKZG84jyq) 
+*   Web Tutorials: [R Primers](https://www.google.com/url?q=https://posit.cloud/learn/recipes&sa=D&source=editors&ust=1715695049773633&usg=AOvVaw30uz9V3jarMy0kgLi-kip5)
+*   Book [R for Data Science](https://www.google.com/url?q=https://r4ds.hadley.nz/&sa=D&source=editors&ust=1715695049773875&usg=AOvVaw1Ly6AECpKSQaYt2-bNaQ5l)
+*   Statistics analysis: [Statistics - A Full Lecture to learn Data Science](https://www.google.com/url?q=https://www.youtube.com/watch?v%3DYm1iH8-GQOE&sa=D&source=editors&ust=1715695049774150&usg=AOvVaw3d3Jac1DZxFCnW7KFPnAmj)
+
+Data Visualization
+------------------
+
+*   Webinars: [ggplot2 workshop part 1](https://www.google.com/url?q=https://www.youtube.com/watch?v%3Dh29g21z0a68&sa=D&source=editors&ust=1715695049774524&usg=AOvVaw3DYPu7yXarC7yFu-F8SL2I) + [ggplot2 workshop part 2](https://www.google.com/url?q=https://www.youtube.com/watch?v%3D0m4yywqNPVY%26t%3D5s&sa=D&source=editors&ust=1715695049774697&usg=AOvVaw2PSy01BNN8KaLMfxB9xHE4)
+*   Book [Data Visualization - A practical introduction](https://www.google.com/url?q=https://socviz.co/&sa=D&source=editors&ust=1715695049774979&usg=AOvVaw2cybnRSwQOKV0NCLxiEM1l) (Healy)
+*   Book [Fundamentals of Data Visualization](https://www.google.com/url?q=https://clauswilke.com/dataviz/&sa=D&source=editors&ust=1715695049775239&usg=AOvVaw3LhPmw4H-vROfNg9VpPsY1) - (Wilke)
+
+Reference Managers
+------------------
+
+*   [Paperpile](https://www.google.com/url?q=https://paperpile.com/app&sa=D&source=editors&ust=1715695049775598&usg=AOvVaw1VnRLPjHYtsogq8adqb7Wm) ($)
+*   [Zotero](https://www.google.com/url?q=https://www.zotero.org/&sa=D&source=editors&ust=1715695049775862&usg=AOvVaw13lvb3tt6Fxbh8-h_uQ6Rf) (free)
+
+Write Dental Research
+---------------------
+
+*   [How to write a Dental Research paper](https://www.google.com/url?q=https://www.goodreports.org/&sa=D&source=editors&ust=1715695049776146&usg=AOvVaw2zxpKU2nskQqIS8oz11_qt)
+*   [Article writing essentials (PLOS)](https://www.google.com/url?q=https://plos.org/resources/writing-center/&sa=D&source=editors&ust=1715695049776361&usg=AOvVaw2BYzFUdlzOwHHf8dhI_94b)
+
+Check your paper
+----------------
+
+*   [Paperpal](https://www.google.com/url?q=https://paperpal.com/&sa=D&source=editors&ust=1715695049776621&usg=AOvVaw0N5-kYJeJvvigZ6BCpYxRj)
+
+Increase your impact
+--------------------
+
+*   [Research Culture is Broken; Open Science can Fix It | Rachael Ainsworth | TEDxMacclesfield](https://www.google.com/url?q=https://www.youtube.com/watch?v%3Dc-bemNZ-IqA&sa=D&source=editors&ust=1715695049777039&usg=AOvVaw3611Y4fw9UDfulji9HpHFp)
+*   [Open Science: what, how & why? (subtitles)](https://www.google.com/url?q=https://www.youtube.com/watch?v%3D3m6p6w8oOw4&sa=D&source=editors&ust=1715695049777327&usg=AOvVaw3YdnvZYyDryMdwYckavVPS)
+*   [The Open Research Lifecycle | Center for Open Science](https://www.google.com/url?q=https://www.youtube.com/watch?v%3D9YuNGB3vNOw&sa=D&source=editors&ust=1715695049777572&usg=AOvVaw3eDGT3qQ_BaBf9MDV1wtZv)
+*   FAIR data [Knowledge clip: FAIR data principles](https://www.google.com/url?q=https://www.youtube.com/watch?v%3D2uZxFu9SFi8&sa=D&source=editors&ust=1715695049777841&usg=AOvVaw0x1S6C7eQrNDz8x7B1mg1q)
