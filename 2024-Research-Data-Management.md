@@ -4,6 +4,9 @@
 **Email:** [sergio.uribe@rsu.lv](mailto:sergio.uribe@rsu.lv)  
 **Date:** 24 Apr 2024
 
+## Slides
+* [Effective research data management and introduction in appropriate AI tools](https://docs.google.com/presentation/d/e/2PACX-1vTHkuinEZXDKtjzaQZE_doKLN9e51pUq2-h8_AhRA5FJpe1OLpqpQoh9HN3o8bJgHffV3HQnIvD34zW/pub?start=false&loop=false&delayms=3000)
+
 ## Sites
 - [RSU Research Data Management Site](https://www.rsu.lv/en/research/research-data-management): General information, FAIR data principles.
 - [Equator Network](https://www.equator-network.org/): Reporting Guidelines (Medical research).
