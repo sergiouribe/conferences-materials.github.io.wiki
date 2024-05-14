@@ -1,0 +1,26 @@
+# Research Data Management Tools
+[Sergio Uribe](https://science.rsu.lv/en/persons/sergio-e-uribe) - [sergio.uribe@rsu.lv](mailto:sergio.uribe@rsu.lv) - 24 Apr 2024
+## Sites
+[RSU Research Data Management Site](https://www.rsu.lv/en/research/research-data-management): General information, FAIR data
+[Equator Network](https://www.equator-network.org/): Reporting Guidelines (Medical research)
+[ISRCTN](https://www.isrctn.com/): Clinical Research Protocols
+[OSF](https://osf.io/): General Data repository with research protocol registration templates
+[A Curated Collection of Data Management Resources](https://cghlewis.com/blog/data_mgmt_resources/)
+DMP Template
+[RSU Template](https://docs.google.com/document/d/e/2PACX-1vSHvEM99CPghFpGMXzFmSETZV8DSTnGKPuRcUDyijjBvbvn0BNuUQpSYHYukNyJmkP6-f3F-pu6SQgo/pub)
+## Other data management tools
+[DMP](https://dmponline.dcc.ac.uk/): Research Data Management Plan Creator tool
+[DMP Tool](https://dmptool.org/): Research Data Management Plan Creator tool
+[Argos](https://argos.openaire.eu/home): Data Management Plan Creator tool
+## Tools
+[Paperpile](https://paperpile.com/app): Reference Manager (free alternative: [Zotero](https://www.zotero.org/))
+
+
+[RSU Dataverse:](https://dataverse.rsu.lv/) RSU Institutional data repository (alternative: Zenodo)
+[Paperpal](https://paperpal.com/): Manuscript checker
+[Elicit](https://elicit.com/): research AI search engine
+## Suggested readings
+[Data organization in spreadsheets](https://peerj.com/preprints/3183v1/)
+[How to Share Data for Collaboration](https://www.tandfonline.com/doi/full/10.1080/00031305.2017.1375987)
+[Utrech University: Open Science](https://www.uu.nl/en/research/open-science)
+[Naming things](https://datamgmtinedresearch.com/style)
