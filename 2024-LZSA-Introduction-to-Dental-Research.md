@@ -1,7 +1,11 @@
-LZSA Research Conference
+LZSA Research Conference: Introduction to Research for Health Students
 ========================
+Sergio Uribe, DDS, MSc, PhD. - [Associate Professor and Lead Researcher, Dept of Conservative Dentistry and Oral Health, Riga Stradins University, Riga, Latvia](https://science.rsu.lv/en/persons/sergio-e-uribe)
 
-[Sergio Uribe, Assoc Prof. RSU](https://www.google.com/url?q=https://science.rsu.lv/en/persons/sergio-e-uribe&sa=D&source=editors&ust=1715695049769850&usg=AOvVaw3KTO3lUtwwIL-oQ3taNEVM) - [@sergiouribe](https://www.google.com/url?q=https://twitter.com/sergiouribe&sa=D&source=editors&ust=1715695049770228&usg=AOvVaw3u1p1JxE-xaQ8CGzULWBqm) - [sergio.uribe@rsu.lv](mailto:sergio.uribe@rsu.lv) 
+Associate Editor Journal of Dental Research
+
+More info: https://www.sergiouri.be/  - Twitter: [sergiouribe](https://twitter.com/sergiouribe)
+
 
 The research question
 ---------------------
