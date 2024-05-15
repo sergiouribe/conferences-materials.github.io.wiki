@@ -3,6 +3,7 @@
 * R4DS
 
 ## Data visualization
+* [Full tutorial Data Viz - Cedric Scherer](https://cedricscherer.netlify.app/2019/08/05/a-ggplot2-tutorial-for-beautiful-plotting-in-r/)
 
 # Statistical Analysis
 ## Free books
