@@ -27,8 +27,7 @@ Data Analysis
 -------------
 
 * Essential: [Data organization in spreadsheets](https://peerj.com/preprints/3183v1/)<span style="text-decoration:underline;"> & [How to Share Data for Collaboration](https://www.tandfonline.com/doi/full/10.1080/00031305.2017.1375987)</span>  
-* [Beginner - Learn | RStudio Education](https://www.google.com/url?q=https://education.rstudio.com/learn/beginner/&sa=D&source=editors&ust=1715695049773372&usg=AOvVaw11yKlSrPkr3W-NKZG84jyq) 
-*   Web Tutorials: [R Primers](https://www.google.com/url?q=https://posit.cloud/learn/recipes&sa=D&source=editors&ust=1715695049773633&usg=AOvVaw30uz9V3jarMy0kgLi-kip5)
+* [Beginner - Learn | RStudio Education](https://www.google.com/url?q=https://education.rstudio.com/learn/beginner/&sa=D&source=editors&ust=1715695049773372&usg=AOvVaw11yKlSrPkr3W-NKZG84jyq) and  Web Tutorials: [R Primers](https://www.google.com/url?q=https://posit.cloud/learn/recipes&sa=D&source=editors&ust=1715695049773633&usg=AOvVaw30uz9V3jarMy0kgLi-kip5)
 *   Book [R for Data Science](https://www.google.com/url?q=https://r4ds.hadley.nz/&sa=D&source=editors&ust=1715695049773875&usg=AOvVaw1Ly6AECpKSQaYt2-bNaQ5l)
 *   Statistics analysis: [Statistics - A Full Lecture to learn Data Science](https://www.google.com/url?q=https://www.youtube.com/watch?v%3DYm1iH8-GQOE&sa=D&source=editors&ust=1715695049774150&usg=AOvVaw3d3Jac1DZxFCnW7KFPnAmj)
 * [Learn Statistics with JASP](https://learnstatswithjasp.com/)
