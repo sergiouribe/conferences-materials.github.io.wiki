@@ -2,6 +2,11 @@
 ## The basics
 * R4DS
 
+
+# Data management
+* [Tidy Spreadsheets in Medical Research - Peter Higgins - R/Medicine Workshop - 2021-02-23](https://www.youtube.com/watch?v=9f-hpJbjKZo&t=7s)
+* [Cleaning Medical Data with R](https://shannonpileggi.github.io/rmedicine-data-cleaning-2023/slidespage.html)
+
 ## Data visualization
 * [Full tutorial Data Viz - Cedric Scherer](https://cedricscherer.netlify.app/2019/08/05/a-ggplot2-tutorial-for-beautiful-plotting-in-r/)
 
