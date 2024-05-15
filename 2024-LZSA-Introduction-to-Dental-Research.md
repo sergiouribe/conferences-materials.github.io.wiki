@@ -67,3 +67,42 @@ Increase your impact
 *   [The Open Research Lifecycle | Center for Open Science](https://www.google.com/url?q=https://www.youtube.com/watch?v%3D9YuNGB3vNOw&sa=D&source=editors&ust=1715695049777572&usg=AOvVaw3eDGT3qQ_BaBf9MDV1wtZv)
 *   FAIR data [Knowledge clip: FAIR data principles](https://www.google.com/url?q=https://www.youtube.com/watch?v%3D2uZxFu9SFi8&sa=D&source=editors&ust=1715695049777841&usg=AOvVaw0x1S6C7eQrNDz8x7B1mg1q)
 * (Optional: Book [The Turing Way](https://the-turing-way.netlify.app/index.html))
+
+
+# Contents
+
+## Abstract
+
+This lecture is designed to provide dental students with practical knowledge for their research journey. It will guide them through the entire research process, from the initial generation of research ideas to maximizing research impact through open science.
+
+We will discuss:
+
+### Finding research ideas
+
+- Where to look for research ideas, focusing on literature searches
+- Refining research ideas
+- Developing a research question
+
+### Tools for searching and planning research
+
+- Various tools and resources available for conducting a thorough literature search, including databases, search engines, and AI
+- Developing a research plan
+    - Ensuring alignment between the research question and study design
+    - Developing a data collection plan
+
+### Data collection and management
+
+- Tools for data collection
+- Research data management
+    - Data organization, documentation, and storage
+- Exploratory data analysis techniques
+    - Data visualization and summary statistics
+
+### Increasing the impact of research through open science
+
+- How to increase the impact of dental research using open science principles
+    - Pre-registration
+    - Data sharing
+    - Pre-prints
+- Benefits of open science for dental research
+- How to implement these practices in your research
