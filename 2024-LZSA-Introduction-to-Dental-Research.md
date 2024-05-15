@@ -64,3 +64,4 @@ Increase your impact
 *   [Open Science: what, how & why? (subtitles)](https://www.google.com/url?q=https://www.youtube.com/watch?v%3D3m6p6w8oOw4&sa=D&source=editors&ust=1715695049777327&usg=AOvVaw3YdnvZYyDryMdwYckavVPS)
 *   [The Open Research Lifecycle | Center for Open Science](https://www.google.com/url?q=https://www.youtube.com/watch?v%3D9YuNGB3vNOw&sa=D&source=editors&ust=1715695049777572&usg=AOvVaw3eDGT3qQ_BaBf9MDV1wtZv)
 *   FAIR data [Knowledge clip: FAIR data principles](https://www.google.com/url?q=https://www.youtube.com/watch?v%3D2uZxFu9SFi8&sa=D&source=editors&ust=1715695049777841&usg=AOvVaw0x1S6C7eQrNDz8x7B1mg1q)
+* (Optional: Book [The Turing Way](https://the-turing-way.netlify.app/index.html))
