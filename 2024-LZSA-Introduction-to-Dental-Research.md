@@ -48,7 +48,8 @@ Reference Managers
 Write Dental Research
 ---------------------
 
-*   [How to write a Dental Research paper](https://www.google.com/url?q=https://www.goodreports.org/&sa=D&source=editors&ust=1715695049776146&usg=AOvVaw2zxpKU2nskQqIS8oz11_qt)
+* [Richards, D., 2009. All right, SQUIRE? Evid. Based. Dent. 10, 57–58.](https://paperpile.com/app/p/ef0904be-7454-0477-8c2c-497e81b8bb95)  
+* [How to write a Dental Research paper](https://www.google.com/url?q=https://www.goodreports.org/&sa=D&source=editors&ust=1715695049776146&usg=AOvVaw2zxpKU2nskQqIS8oz11_qt)
 *   [Article writing essentials (PLOS)](https://www.google.com/url?q=https://plos.org/resources/writing-center/&sa=D&source=editors&ust=1715695049776361&usg=AOvVaw2BYzFUdlzOwHHf8dhI_94b)
 
 Check your paper
