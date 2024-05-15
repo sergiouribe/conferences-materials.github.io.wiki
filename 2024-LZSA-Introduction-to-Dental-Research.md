@@ -31,6 +31,7 @@ Data Analysis
 *   Web Tutorials: [R Primers](https://www.google.com/url?q=https://posit.cloud/learn/recipes&sa=D&source=editors&ust=1715695049773633&usg=AOvVaw30uz9V3jarMy0kgLi-kip5)
 *   Book [R for Data Science](https://www.google.com/url?q=https://r4ds.hadley.nz/&sa=D&source=editors&ust=1715695049773875&usg=AOvVaw1Ly6AECpKSQaYt2-bNaQ5l)
 *   Statistics analysis: [Statistics - A Full Lecture to learn Data Science](https://www.google.com/url?q=https://www.youtube.com/watch?v%3DYm1iH8-GQOE&sa=D&source=editors&ust=1715695049774150&usg=AOvVaw3d3Jac1DZxFCnW7KFPnAmj)
+* [Learn Statistics with JASP](https://learnstatswithjasp.com/)
 
 Data Visualization
 ------------------
