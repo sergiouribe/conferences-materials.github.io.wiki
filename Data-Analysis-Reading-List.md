@@ -8,7 +8,10 @@
 * [Cleaning Medical Data with R](https://shannonpileggi.github.io/rmedicine-data-cleaning-2023/slidespage.html)
 
 ## Data visualization
+* [Best Practices for Data Visualisation](https://royal-statistical-society.github.io/datavisguide/)
 * [Full tutorial Data Viz - Cedric Scherer](https://cedricscherer.netlify.app/2019/08/05/a-ggplot2-tutorial-for-beautiful-plotting-in-r/)
+* Book [Data Visualization - A practical introduction - Kieran Healy](https://socviz.co/)
+* [Fundamentals of Data Visualization -Claus O. Wilke ](https://clauswilke.com/dataviz/)
 
 # Statistical Analysis
 ## Free books
