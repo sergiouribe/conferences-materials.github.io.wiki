@@ -38,8 +38,7 @@ Data Visualization
 ------------------
 
 *   Webinars: [ggplot2 workshop part 1](https://www.google.com/url?q=https://www.youtube.com/watch?v%3Dh29g21z0a68&sa=D&source=editors&ust=1715695049774524&usg=AOvVaw3DYPu7yXarC7yFu-F8SL2I) + [ggplot2 workshop part 2](https://www.google.com/url?q=https://www.youtube.com/watch?v%3D0m4yywqNPVY%26t%3D5s&sa=D&source=editors&ust=1715695049774697&usg=AOvVaw2PSy01BNN8KaLMfxB9xHE4)
-*   Book [Data Visualization - A practical introduction](https://www.google.com/url?q=https://socviz.co/&sa=D&source=editors&ust=1715695049774979&usg=AOvVaw2cybnRSwQOKV0NCLxiEM1l) (Healy)
-*   Book [Fundamentals of Data Visualization](https://www.google.com/url?q=https://clauswilke.com/dataviz/&sa=D&source=editors&ust=1715695049775239&usg=AOvVaw3LhPmw4H-vROfNg9VpPsY1) - (Wilke)
+*   [Best Practices for Data Visualisation](https://royal-statistical-society.github.io/datavisguide/)
 * [Full tutorial Data Viz - Cedric Scherer](https://cedricscherer.netlify.app/2019/08/05/a-ggplot2-tutorial-for-beautiful-plotting-in-r/)
 
 Reference Managers
